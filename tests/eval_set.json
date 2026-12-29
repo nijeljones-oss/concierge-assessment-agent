@@ -1,0 +1,28 @@
+[
+  {
+    "id": "eval_flight_ok",
+    "tool": "search_synthetic_flights",
+    "input": {"origin": "SEA", "destination": "DEN", "nights": 3, "max_budget_usd": 500.0},
+    "expected_status": "ok"
+  },
+  {
+    "id": "eval_flight_budget_recovery",
+    "tool": "search_synthetic_flights",
+    "input": {"origin": "SEA", "destination": "DEN", "nights": 3, "max_budget_usd": 50.0},
+    "expected_status": "error",
+    "expected_error_code": "BUDGET_EXCEEDED"
+  },
+  {
+    "id": "eval_meal_vegan",
+    "tool": "generate_daily_meal_plan",
+    "input": {"dietary_preference": "vegan", "days": 2, "daily_calorie_target": 1800},
+    "expected_status": "ok"
+  },
+  {
+    "id": "eval_booking_hitl_required",
+    "tool": "reserve_synthetic_itinerary",
+    "input": {"itinerary_id": "trip-001", "total_cost_usd": 350.0, "human_confirmed": false},
+    "expected_status": "error",
+    "expected_error_code": "HUMAN_CONFIRMATION_REQUIRED"
+  }
+]
