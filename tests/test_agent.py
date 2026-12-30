@@ -63,8 +63,8 @@ def test_policy_budget_cap_guardrail():
 def test_multi_agent_routing():
     sub_names = {a.name for a in root_agent.sub_agents}
     assert {"travel_planner_agent", "meal_planner_agent", "booking_executor_agent"} == sub_names
-    assert "pro" in root_agent.model
-    assert all("flash" in a.model for a in root_agent.sub_agents)
+    assert "3.8" in root_agent.model
+    assert all("3.8" in a.model for a in root_agent.sub_agents)
 
 
 @pytest.mark.asyncio

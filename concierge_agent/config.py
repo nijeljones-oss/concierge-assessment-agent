@@ -14,6 +14,6 @@ def get_secret(secret_id: str, default: str | None = None) -> str | None:
     return response.payload.data.decode("UTF-8")
 
 
-DEFAULT_PRO_MODEL = os.getenv("CONCIERGE_PRO_MODEL", "gemini-2.5-pro")
-DEFAULT_FLASH_MODEL = os.getenv("CONCIERGE_FLASH_MODEL", "gemini-2.5-flash")
+DEFAULT_PRO_MODEL = os.getenv("CONCIERGE_PRO_MODEL", "gemini-3.8-flash")
+DEFAULT_FLASH_MODEL = os.getenv("CONCIERGE_FLASH_MODEL", "gemini-3.8-flash")
 MAX_TRIP_BUDGET_USD = float(os.getenv("MAX_TRIP_BUDGET_USD", "3000.0"))
